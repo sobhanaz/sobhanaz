@@ -42,7 +42,7 @@ I founded and lead **[TECSO](https://github.com/Tecso-Dev)** (راهکارپرد
 <tr>
 <td width="33%" valign="top"><sub>ROLE FIT</sub><h4>AI product engineering</h4><p>LLM systems, agents with approval gates, full-stack Go / TypeScript / Python.</p></td>
 <td width="33%" valign="top"><sub>PROOF</sub><h4>Products in use</h4><p>SorinFlow, NOXIOAI and KhodroBin are built and run by my team, from data pipeline to deploy.</p></td>
-<td width="33%" valign="top"><sub>CREDENTIALS</sub><h4>BSc + C2 English</h4><p>Computer Engineering, University of Tabriz. English C2 (<a href="https://cert.efset.org/en/odLaRd">EF SET 76/100</a>), native Persian.</p></td>
+<td width="33%" valign="top"><sub>CREDENTIALS</sub><h4>BSc + C2 English</h4><p>Computer Engineering, Urmia University. English C2 (<a href="https://cert.efset.org/en/odLaRd">EF SET 76/100</a>), native Persian.</p></td>
 </tr>
 </table>
 
@@ -108,7 +108,7 @@ I founded and lead **[TECSO](https://github.com/Tecso-Dev)** (راهکارپرد
 <tr><td width="20%" valign="top"><b>2018 – now</b></td><td valign="top"><b>Founder & Technical Lead · TECSO</b><br />End-to-end delivery of web, AI and infrastructure projects for Iranian businesses. The products above are built and run by this team.</td></tr>
 <tr><td valign="top"><b>2024 – 2025</b></td><td valign="top"><b>IT & Communications · Red Crescent Society, West Azerbaijan</b><br />Designed and deployed multi-branch network infrastructure (Cisco, MikroTik, Juniper, HP ProLiant) for disaster-response operations.</td></tr>
 <tr><td valign="top"><b>2022 – 2024</b></td><td valign="top"><b>COO & Head of Engineering · Saxtiran</b><br />Go microservices, Vue front-end, Flutter app, Kubernetes, Prometheus and Grafana.</td></tr>
-<tr><td valign="top"><b>Education</b></td><td valign="top"><b>BSc Computer Engineering · University of Tabriz</b><br />2018 – 2021</td></tr>
+<tr><td valign="top"><b>Education</b></td><td valign="top"><b>BSc Computer Engineering · Urmia University</b><br />2018 – 2023</td></tr>
 <tr><td valign="top"><b>Certificates</b></td><td valign="top"><b>Rust</b> · <a href="https://www.futurelearn.com/certificates/dqgakg6">Rust Programming, JetBrains Academy</a> · Getting Started with Rust, The Linux Foundation<br /><b>Security</b> · Developing Secure Software (LFD121), The Linux Foundation / OpenSSF<br /><b>AI</b> · Claude Academy by Anthropic: <a href="https://academy.claude.com/verify/a3c3ba53d7f1232f28e855ff8aa4a442">Claude 101</a> · <a href="https://academy.claude.com/verify/4c408015797182ecb560a6f06e93c40b">AI Fluency</a> · <a href="https://academy.claude.com/verify/c827329706da80309bd0c9879976dfed">Human-agent teams</a><br /><b>Engineering</b> · <a href="https://www.hackerrank.com/certificates/5a8991864245">Software Engineer, HackerRank</a></td></tr>
 </table>
 
