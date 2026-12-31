@@ -30,7 +30,7 @@ I have been building software since I started university in 2018, and in 2021 I 
 - **Local Jarvis** · private AI agent on my own GPU server
 - **BOBRES** · Telegram store, Mini App and dashboard
 - **NOXIOAI** · AI that answers a business's customers
-- **Rust Zero** · a 72-lesson Rust course in Persian
+- **Internships** · my Rust, SEO and Go courses
 
 <sub>🟢 Open to remote roles and contracts</sub>
 
@@ -66,8 +66,8 @@ I have been building software since I started university in 2018, and in 2021 I 
 </td>
 <td width="50%" valign="top">
 <sub>REAL ESTATE · CLIENT PROJECT, 2026 · CODE IS PUBLIC</sub>
-<h3><a href="https://github.com/Tecso-Dev/sorinflow">SorinFlow</a></h3>
-<p>Persian real-estate CRM and property data platform, completed and delivered to the client: 300+ API routes, a React staff panel, SMS and email tools, and Kubernetes deploys with automatic rollback. Its Android companion, <a href="https://github.com/sobhanaz/sorinflow-sms-forwarder">SorinFlow Forwarder</a>, passes one-time codes to the server within seconds.</p>
+<h3><a href="https://github.com/Tecso-Dev/sorinflow">SorinFlow Data Manager</a></h3>
+<p>First part of SorinFlow: a Persian real-estate CRM and property data platform, completed and delivered to the client: 300+ API routes, a React staff panel, SMS and email tools, and Kubernetes deploys with automatic rollback.</p>
 <sub><code>FastAPI</code> <code>Playwright</code> <code>PostgreSQL</code> <code>k3s</code></sub>
 </td>
 </tr>
@@ -85,9 +85,41 @@ I have been building software since I started university in 2018, and in 2021 I 
 <sub><code>Go</code> <code>Vue 3</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<sub>ANDROID · SECOND PART OF SORINFLOW</sub>
+<h3><a href="https://github.com/sobhanaz/sorinflow-sms-forwarder">SorinFlow SMS Forwarder</a></h3>
+<p>Android app that passes one-time codes from a phone to the SorinFlow server within seconds. Every message is signed, and the phone reports every five minutes that it is still working. Built on an open-source SMS gateway by Konstantin Bogomolov.</p>
+<sub><code>Java</code> <code>Android</code> <code>GitHub Actions</code></sub>
+</td>
+<td width="50%" valign="top">
+<sub>PRIVATE AI AGENT · STATION IS OPEN SOURCE</sub>
+<h3><a href="https://github.com/sobhanaz/ai-station">Local Jarvis</a></h3>
+<p>AI agent on my own GPU server that works on Telegram in Persian and English. It uses only a fixed list of safe actions, changes wait for my yes, and an emergency stop cuts it off. 130 automated tests.</p>
+<sub><code>Python</code> <code>FastAPI</code> <code>Vue 3</code> <code>Qwen</code> <code>Docker</code></sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<sub>MENTOR · BUILT BY THREE TECSO INTERNS · IN DEVELOPMENT</sub>
+<h3><a href="https://github.com/Tecso-Dev/sarmiz">Sarmiz</a></h3>
+<p>QR menu and ordering for cafes: guests scan a code at the table, see the menu in their own language, order and pay, and the order appears on the kitchen screen. I am the mentor and wrote the plan and the technical spec; the interns build the product.</p>
+<sub><code>Go</code> <code>gRPC</code> <code>NATS</code> <code>PostgreSQL</code> <code>React</code> <code>TypeScript</code></sub>
+</td>
+</tr>
 </table>
 
 <p align="center"><sub>More in <a href="https://github.com/sobhanaz?tab=repositories">my repositories</a> and the <a href="https://github.com/Tecso-Dev">TECSO organization</a>.</sub></p>
+
+## Internship courses
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><sub>RUST INTERNSHIP</sub><h4>Rust Zero</h4><p>72 sessions in Persian, 180 class hours, from the first line of code to a product that a real company tries. I wrote all of it.</p></td>
+<td width="33%" valign="top"><sub>SEO INTERNSHIP</sub><h4>SEO Zero</h4><p>24 sessions in Persian over 12 weeks: SEO, GEO and AEO, practised on the student's own live site. I wrote all of it.</p></td>
+<td width="33%" valign="top"><sub>GO INTERNSHIP</sub><h4>From Linux and Go to Kubernetes and AI</h4><p>45 sessions, with lessons by my teammate. I wrote the open-source <a href="https://github.com/sobhanaz/go-from-beginner-to-pro">20-session Go course</a> and the three-hour <a href="https://github.com/sobhanaz/go-devops-build-ship-exam">practical exam</a>.</p></td>
+</tr>
+</table>
 
 ## Technical toolkit
 
