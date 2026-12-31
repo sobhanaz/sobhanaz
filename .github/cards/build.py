@@ -17,7 +17,7 @@ from xml.sax.saxutils import escape
 
 PROFILE = {
     "name": "Sobhan Azimzadeh",
-    "kicker": "FOUNDER · AI PRODUCT ENGINEER · IRAN · REMOTE",
+    "kicker": "FULL-STACK & AI PRODUCT ENGINEER · IRAN · REMOTE",
     "role": "Founder & Technical Lead at TECSO",
     "lines": ["I ship LLM-powered products end-to-end, and the", "infrastructure that keeps them honest."],
     "chips": ["Go", "TypeScript", "Python", "Vue · Nuxt", "Kubernetes", "LLM agents"],
@@ -255,7 +255,7 @@ def hero(s):
     live = ""
     if top:
         label = f'{top["name"]} · {fmt(top["commits"])} commits in {BUILDING_DAYS} days'
-        lw = 124 + len(label) * 7.1
+        lw = 152 + len(label) * 7.25
         live = (
             f'<rect x="44" y="226" width="{lw:.0f}" height="30" rx="15" fill="{C["green"]}" fill-opacity=".08" stroke="{C["green"]}" stroke-opacity=".45"/>'
             f'<circle cx="62" cy="241" r="6" fill="{C["green"]}" fill-opacity=".25" class="{uid}-pulse"/><circle cx="62" cy="241" r="3.2" fill="{C["green"]}"/>'

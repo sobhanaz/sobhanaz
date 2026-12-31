@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://sobhanaz.github.io">
-  <img src="https://raw.githubusercontent.com/sobhanaz/sobhanaz/cards/hero.svg" width="100%" alt="Sobhan Azimzadeh — Founder & Technical Lead at TECSO, AI product engineer" />
+  <img src="https://raw.githubusercontent.com/sobhanaz/sobhanaz/cards/hero.svg" width="100%" alt="Sobhan Azimzadeh — Founder & Technical Lead at TECSO, full-stack and AI product engineer" />
 </a>
 
 <a href="https://sobhanaz.github.io"><img src="https://img.shields.io/badge/Portfolio-818cf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;
@@ -20,19 +20,19 @@
 
 <sub>ABOUT · URMIA, IRAN · REMOTE WORLDWIDE</sub>
 
-I founded and lead **[TECSO](https://github.com/Tecso-Dev)** (راهکارپرداز فن‌آوران هوشمند), a software and infrastructure studio building products since 2018. My day-to-day: **Go** and **Python (FastAPI)** back-ends, **Vue / Nuxt** and **React** front-ends, PostgreSQL and Redis, Docker and Kubernetes, plus the evals, guards and CI/CD that keep AI features reliable in production.
+I have been building software since I started university in 2018, and in 2021 I founded **[TECSO](https://github.com/Tecso-Dev)** (راهکارپرداز فن‌آوران هوشمند), a small software studio. I write **Go** and **Python (FastAPI)** back ends and **Vue / Nuxt** and **React** front ends, and I run them on Linux with Docker, Kubernetes and CI/CD. My recent work is AI features that stay under control: agents that wait for a person's approval, and explanations that are checked before anyone sees them.
 
 </td>
 <td width="36%" valign="top">
 
 <sub>RIGHT NOW</sub>
 
-- **BOBRES** · Telegram sales bot, Mini App and panel
-- **SorinFlow** · scaling the real-estate CRM
-- **NOXIOAI** · building AI staff for SMBs
-- **KhodroBin** · tuning ranking and guards
+- **Local Jarvis** · private AI agent on my own GPU server
+- **BOBRES** · Telegram store, Mini App and dashboard
+- **NOXIOAI** · AI that answers a business's customers
+- **Rust Zero** · a 72-lesson Rust course in Persian
 
-<sub>🟢 Open to select remote roles and contracts</sub>
+<sub>🟢 Open to remote roles and contracts</sub>
 
 </td>
 </tr>
@@ -40,8 +40,8 @@ I founded and lead **[TECSO](https://github.com/Tecso-Dev)** (راهکارپرد
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><sub>ROLE FIT</sub><h4>AI product engineering</h4><p>LLM systems, agents with approval gates, full-stack Go / TypeScript / Python.</p></td>
-<td width="33%" valign="top"><sub>PROOF</sub><h4>Products in use</h4><p>SorinFlow, NOXIOAI and KhodroBin are built and run by my team, from data pipeline to deploy.</p></td>
+<td width="33%" valign="top"><sub>ROLE FIT</sub><h4>Full-stack & AI product engineering</h4><p>Go, TypeScript and Python products, LLM features, and agents with approval gates.</p></td>
+<td width="33%" valign="top"><sub>PROOF</sub><h4>Finished products</h4><p>BOBRES has 40+ releases. SorinFlow was completed and delivered to its client.</p></td>
 <td width="33%" valign="top"><sub>CREDENTIALS</sub><h4>BSc + C2 English</h4><p>Computer Engineering, Urmia University. English C2 (<a href="https://cert.efset.org/en/odLaRd">EF SET 76/100</a>), native Persian.</p></td>
 </tr>
 </table>
@@ -65,9 +65,9 @@ I founded and lead **[TECSO](https://github.com/Tecso-Dev)** (راهکارپرد
 <sub><code>Go</code> <code>FastAPI</code> <code>Nuxt 3</code> <code>PostgreSQL</code> <code>Ollama</code></sub>
 </td>
 <td width="50%" valign="top">
-<sub>REAL ESTATE · <a href="https://sorinflow.com">sorinflow.com ↗</a></sub>
-<h3><a href="https://github.com/Tecso-Dev/SorinFlow-DaTA-mAmager">SorinFlow</a></h3>
-<p>Divar scraper plus Persian CRM: 189 endpoints, RBAC, SMS and email panels, 6 AI agents, 775 tests and a k3s deploy with auto-rollback and encrypted off-site backups.</p>
+<sub>REAL ESTATE · CLIENT PROJECT, 2026 · CODE IS PUBLIC</sub>
+<h3><a href="https://github.com/Tecso-Dev/sorinflow">SorinFlow</a></h3>
+<p>Persian real-estate CRM and property data platform, completed and delivered to the client: 300+ API routes, a React staff panel, SMS and email tools, and Kubernetes deploys with automatic rollback. Its Android companion, <a href="https://github.com/sobhanaz/sorinflow-sms-forwarder">SorinFlow Forwarder</a>, passes one-time codes to the server within seconds.</p>
 <sub><code>FastAPI</code> <code>Playwright</code> <code>PostgreSQL</code> <code>k3s</code></sub>
 </td>
 </tr>
@@ -75,14 +75,14 @@ I founded and lead **[TECSO](https://github.com/Tecso-Dev)** (راهکارپرد
 <td width="50%" valign="top">
 <sub>AI SAAS · <a href="https://noxioai.com">noxioai.com ↗</a></sub>
 <h3><a href="https://noxioai.com">NOXIOAI</a></h3>
-<p>Multi-tenant AI customer-response SaaS with a 24/7 Go agent pipeline (JARVIS) that works behind human approval gates.</p>
+<p>Live MVP: AI that answers a business's customers on Telegram from its own knowledge base. JARVIS, its Go agent, drafts messages that a person approves.</p>
 <sub><code>Go</code> <code>Nuxt 3</code> <code>PostgreSQL</code> <code>LLM APIs</code></sub>
 </td>
 <td width="50%" valign="top">
-<sub>PHYSICAL SECURITY · <a href="https://sobhanaz.github.io/Gardian-One/">docs ↗</a></sub>
-<h3><a href="https://github.com/sobhanaz/Gardian-One">Guardian One</a></h3>
-<p>Architecture and documentation for an on-premise, AI-augmented security platform: face recognition, access control, RTLS and an audit trail.</p>
-<sub><code>Go</code> <code>Computer vision</code> <code>NATS</code> <code>React</code> <code>Flutter</code></sub>
+<sub>TELEGRAM COMMERCE · <a href="https://bobresai.cv">bobresai.cv ↗</a></sub>
+<h3><a href="https://github.com/sobhanaz/bobres-3x-ui-telegram-panel">BOBRES</a></h3>
+<p>Self-hosted VPN subscription store: a Telegram bot, a Mini App and a web dashboard with payments, resellers, encrypted backups and a one-command installer. Nine Docker services.</p>
+<sub><code>Go</code> <code>Vue 3</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></sub>
 </td>
 </tr>
 </table>
@@ -105,9 +105,11 @@ I founded and lead **[TECSO](https://github.com/Tecso-Dev)** (راهکارپرد
 ## Experience
 
 <table width="100%">
-<tr><td width="20%" valign="top"><b>2018 – now</b></td><td valign="top"><b>Founder & Technical Lead · TECSO</b><br />End-to-end delivery of web, AI and infrastructure projects for Iranian businesses. The products above are built and run by this team.</td></tr>
-<tr><td valign="top"><b>2024 – 2025</b></td><td valign="top"><b>IT & Communications · Red Crescent Society, West Azerbaijan</b><br />Designed and deployed multi-branch network infrastructure (Cisco, MikroTik, Juniper, HP ProLiant) for disaster-response operations.</td></tr>
-<tr><td valign="top"><b>2022 – 2024</b></td><td valign="top"><b>COO & Head of Engineering · Saxtiran</b><br />Go microservices, Vue front-end, Flutter app, Kubernetes, Prometheus and Grafana.</td></tr>
+<tr><td width="20%" valign="top"><b>2021 – now</b></td><td valign="top"><b>Founder & Technical Lead · TECSO</b><br />Web, mobile and AI products for businesses, from first proposal to delivery.</td></tr>
+<tr><td valign="top"><b>2026 – now</b></td><td valign="top"><b>Founder & Engineer · NOXIOAI</b><br />Go services, PostgreSQL and a Nuxt 3 front end in four languages.</td></tr>
+<tr><td valign="top"><b>2024 – 2026</b></td><td valign="top"><b>Assistant to the Head of IT (national service) · Red Crescent, West Azerbaijan</b><br />One of two people responsible for the province's network and server room: Cisco, MikroTik, Juniper, HP ProLiant.</td></tr>
+<tr><td valign="top"><b>2022 – 2024</b></td><td valign="top"><b>COO & Head of Design and Programming · Saxtiran</b><br />"Made in Iran" trade platform that connects Iranian producers with traders, suppliers and investors. Led a 15-person team from the 111-page proposal to a finished platform, planned as 17 services on Kubernetes. We ran it as a pilot; it was not launched publicly because the owner could not fund it.</td></tr>
+<tr><td valign="top"><b>2018 – 2021</b></td><td valign="top"><b>Freelance Full-Stack Developer</b><br />Client jobs and university projects, first on MongoDB, then in Go with PostgreSQL and GraphQL.</td></tr>
 <tr><td valign="top"><b>Education</b></td><td valign="top"><b>BSc Computer Engineering · Urmia University</b><br />2018 – 2023</td></tr>
 <tr><td valign="top"><b>Certificates</b></td><td valign="top"><b>Rust</b> · <a href="https://www.futurelearn.com/certificates/dqgakg6">Rust Programming, JetBrains Academy</a> · Getting Started with Rust, The Linux Foundation<br /><b>Security</b> · Developing Secure Software (LFD121), The Linux Foundation / OpenSSF<br /><b>AI</b> · Claude Academy by Anthropic: <a href="https://academy.claude.com/verify/a3c3ba53d7f1232f28e855ff8aa4a442">Claude 101</a> · <a href="https://academy.claude.com/verify/4c408015797182ecb560a6f06e93c40b">AI Fluency</a> · <a href="https://academy.claude.com/verify/c827329706da80309bd0c9879976dfed">Human-agent teams</a><br /><b>Engineering</b> · <a href="https://www.hackerrank.com/certificates/5a8991864245">Software Engineer, HackerRank</a></td></tr>
 </table>
@@ -127,7 +129,7 @@ I founded and lead **[TECSO](https://github.com/Tecso-Dev)** (راهکارپرد
 </td>
 <td width="50%" valign="top">
 <sub>REMOTE ROLES</sub>
-<h4>AI product engineering, LLM systems, full-stack</h4>
+<h4>Full-stack & AI product engineering</h4>
 <p>Open to select remote roles and contracts where I can own a feature from data pipeline to production.</p>
 </td>
 </tr>
