@@ -59,10 +59,10 @@ I have been building software since I started university in 2018, and in 2021 I 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<sub>MARKETPLACE SEARCH · OPEN SOURCE</sub>
-<h3><a href="https://github.com/sobhanaz/khodrobin">KhodroBin</a></h3>
-<p>Multi-source used-car price engine: 5 crawlers, one car resolved across listings, sub-millisecond ranking and a five-axis hallucination guard on every LLM explanation. 268 tests gate each deploy.</p>
-<sub><code>Go</code> <code>FastAPI</code> <code>Nuxt 3</code> <code>PostgreSQL</code> <code>Ollama</code></sub>
+<sub>USED-CAR PRICE COMPARISON · OPEN SOURCE</sub>
+<h3><a href="https://github.com/sobhanaz/nurbala">Nurbala</a></h3>
+<p>Ads from five Iranian marketplaces side by side, with the evidence behind every number. Rules answer 90 of 92 test searches without an AI model, and every AI explanation passes five checks first. I built the crawler, search, accounts and AI checks; the evidence engine and the site began as a team project built mainly by my teammate.</p>
+<sub><code>Go</code> <code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>PostgreSQL</code></sub>
 </td>
 <td width="50%" valign="top">
 <sub>REAL ESTATE · CLIENT PROJECT, 2026 · CODE IS PUBLIC</sub>
